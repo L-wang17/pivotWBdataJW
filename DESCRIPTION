@@ -1,0 +1,22 @@
+Package: pivotWBdataJW
+Type: Package
+Title: A Converter of World Bank Data. 
+Version: 0.1.0
+Author: Jianuo Wang
+Maintainer: The package maintainer <jianuo.wang@mail.utoronto.ca>
+Description: This is convenient tool to pivot the World Bank data from wide format to long format.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Import:
+    dplyr,
+    tidyverse
+Suggest:
+    tibble
+    testthat
+Depends: 
+    R (>= 3.5)
+RoxygenNote: 7.3.3
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
