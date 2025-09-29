@@ -12,7 +12,7 @@ pivotolong(data, value_name)
 \item{value_name}{A string specifying the name of the value column in the long format (e.g., "matmor")}
 }
 \description{
-This function called [pivot_longer()](https://tidyr.tidyverse.org/reference/pivot_longer.html to convert the
+This function called [pivot_longer()](https://tidyr.tidyverse.org/reference/pivot_longer.html) to convert the
 World Bank data from wide to long format.
 }
 \examples{
