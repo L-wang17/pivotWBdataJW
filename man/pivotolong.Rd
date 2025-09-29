@@ -2,9 +2,7 @@
 % Please edit documentation in R/pivotolong.R
 \name{pivotolong}
 \alias{pivotolong}
-\title{Pivot WB data from wide to long format
-This function called [pivot_longer()](https://tidyr.tidyverse.org/reference/pivot_longer.html to convert the
-World Bank data from wide to long format.}
+\title{Pivot WB data from wide to long format}
 \usage{
 pivotolong(data, value_name)
 }
@@ -14,7 +12,6 @@ pivotolong(data, value_name)
 \item{value_name}{A string specifying the name of the value column in the long format (e.g., "matmor")}
 }
 \description{
-Pivot WB data from wide to long format
 This function called [pivot_longer()](https://tidyr.tidyverse.org/reference/pivot_longer.html to convert the
 World Bank data from wide to long format.
 }
