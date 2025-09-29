@@ -1,5 +1,5 @@
 #' Pivot WB data from wide to long format
-#
+#'
 #' This function called [pivot_longer()](https://tidyr.tidyverse.org/reference/pivot_longer.html to convert the
 #' World Bank data from wide to long format.
 #'
